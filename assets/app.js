@@ -282,9 +282,9 @@ function render(){
   else if(view==='kitchen')html=kitchen();
   else if(view==='menu')html=menuAdmin();
   else html=dashboard();
-  const _b=document.querySelector('.demo');if(_b)document.documentElement.style.setProperty('--demoh',_b.offsetHeight+'px');
   $('#app').innerHTML=`<div class="demo"><b>RESTORA</b> · ${t('bar')} <button class="lang" id="langBtn">${t('langBtn')}</button></div>${html}<div class="toast" id="toast"></div>`;
 
+  {const _b=document.querySelector('.demo');if(_b)document.documentElement.style.setProperty('--demoh',_b.offsetHeight+'px');}
   if($('#langBtn'))$('#langBtn').onclick=()=>setLang(L==='ar'?'en':'ar');
   $$('[data-cat]').forEach(b=>b.onclick=()=>{window._cat=b.dataset.cat;render()});
   $$('[data-add]').forEach(b=>b.onclick=()=>{addItem(parts[1],b.dataset.add);render()});
