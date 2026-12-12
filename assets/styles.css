@@ -170,3 +170,6 @@ html[dir="rtl"] .qty button{font-size:15px}
 
 /* the demo bar sits above the two-column shell, so it must span both columns */
 .app > .demo{grid-column:1/-1}
+
+/* keep the sidebar inside the viewport under the demo bar */
+@media (min-width:1025px){.side{height:calc(100vh - var(--demoh,0px))}}
