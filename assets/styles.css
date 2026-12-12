@@ -167,3 +167,6 @@ html[dir="rtl"] .toggle:after{left:auto;right:3px}
 html[dir="rtl"] .toggle.on:after{left:auto;right:21px}
 html[dir="rtl"] .ticket .meta,html[dir="rtl"] .mrow__c{letter-spacing:0}
 html[dir="rtl"] .qty button{font-size:15px}
+
+/* the demo bar sits above the two-column shell, so it must span both columns */
+.app > .demo{grid-column:1/-1}
