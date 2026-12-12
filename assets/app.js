@@ -73,7 +73,7 @@ function tm(s){if(!s||L!=='ar')return s||'';return s.split(':').map(x=>Number(x)
 function catName(m){return (L==='ar'&&m.catAr)?m.catAr:m.cat}
 function itemName(mid,fallback){const m=menu().find(x=>x.id===mid);return m?((L==='ar'&&m.nameAr)?m.nameAr:m.name):fallback}
 
-function menu(){let m=S.get('menu',null);if(!m){m=JSON.parse(JSON.stringify(MENU_SEED));S.set('menu',m)}return m}
+function menu(){let m=S.get('menu',null);if(!m||!m.length||m[0].nameAr===undefined){m=JSON.parse(JSON.stringify(MENU_SEED));S.set('menu',m)}return m}
 function saveMenu(m){S.set('menu',m)}
 function tables(){return TABLES_SEED}
 function orders(){let o=S.get('orders',null);if(!o){o=JSON.parse(JSON.stringify(ORDERS_SEED));S.set('orders',o)}return o}
